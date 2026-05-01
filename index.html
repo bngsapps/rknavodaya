@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>RK Navodaya Coaching Center</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#f4f7fb;
+color:#111;
+line-height:1.5;
+}
+
+a{
+text-decoration:none;
+}
+
+.container{
+width:95%;
+max-width:1300px;
+margin:auto;
+}
+
+/* HERO */
+.hero{
+padding:18px 0 10px;
+background:linear-gradient(135deg,#003366,#0059b3);
+color:#fff;
+}
+
+.hero-flex{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.hero-left{
+flex:1;
+min-width:280px;
+}
+
+.hero-left h1{
+font-size:38px;
+margin-bottom:10px;
+line-height:1.2;
+}
+
+.hero-left p{
+font-size:18px;
+margin-bottom:18px;
+opacity:.95;
+}
+
+.hero-buttons{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:13px 20px;
+border-radius:10px;
+font-weight:bold;
+display:inline-block;
+font-size:16px;
+}
+
+.call-btn{
+background:#ffb000;
+color:#111;
+}
+
+.wa-btn{
+background:#25D366;
+color:#fff;
+}
+
+.hero-right{
+width:210px;
+text-align:center;
+}
+
+.hero-right img{
+width:210px;
+height:210px;
+object-fit:cover;
+border-radius:18px;
+border:4px solid #fff;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+/* ACHIEVEMENTS */
+.stats{
+margin-top:-18px;
+padding-bottom:15px;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+.stat-box{
+background:#fff;
+padding:22px 15px;
+text-align:center;
+border-radius:18px;
+box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+
+.stat-box h3{
+font-size:34px;
+color:#d48a00;
+margin-bottom:6px;
+}
+
+.stat-box p{
+font-size:18px;
+font-weight:600;
+}
+
+/* SECTION */
+.section{
+padding:45px 0;
+}
+
+.section h2{
+font-size:34px;
+text-align:center;
+margin-bottom:25px;
+color:#003366;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:18px;
+}
+
+.card{
+background:#fff;
+padding:24px;
+border-radius:16px;
+box-shadow:0 5px 16px rgba(0,0,0,.07);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#003366;
+}
+
+/* Rankers */
+.rankers{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+.rankers img,
+.gallery img{
+width:100%;
+border-radius:14px;
+box-shadow:0 8px 18px rgba(0,0,0,.12);
+}
+
+/* Gallery */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:18px;
+}
+
+/* Floating buttons */
+.float-wrap{
+position:fixed;
+right:18px;
+bottom:18px;
+display:flex;
+flex-direction:column;
+gap:10px;
+z-index:999;
+}
+
+.float-btn{
+width:58px;
+height:58px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+color:#fff;
+box-shadow:0 8px 18px rgba(0,0,0,.22);
+}
+
+.float-call{
+background:#ff9800;
+}
+
+.float-wa{
+background:#25D366;
+}
+
+/* Footer */
+footer{
+background:#003366;
+color:#fff;
+padding:30px 15px;
+text-align:center;
+margin-top:30px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+.hero-left h1{
+font-size:30px;
+}
+
+.hero-right{
+width:160px;
+}
+
+.hero-right img{
+width:160px;
+height:160px;
+}
+
+.stats-grid{
+grid-template-columns:1fr;
+}
+
+.rankers{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media(max-width:600px){
+
+.hero-flex{
+flex-direction:row;
+align-items:center;
+}
+
+.hero-left{
+min-width:100%;
+order:2;
+}
+
+.hero-right{
+order:1;
+margin:auto;
+}
+
+.hero-left h1{
+font-size:26px;
+text-align:center;
+}
+
+.hero-left p{
+text-align:center;
+font-size:16px;
+}
+
+.hero-buttons{
+justify-content:center;
+}
+
+.rankers{
+grid-template-columns:1fr;
+}
+
+.section h2{
+font-size:28px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO FIRST SCREEN -->
+<section class="hero">
+<div class="container">
+<div class="hero-flex">
+
+<div class="hero-left">
+<h1>RK Navodaya Coaching Center</h1>
+<p>Navodaya / Sainik Entrance Coaching for 6th Class Admissions. Online, Offline & Hostel Facility Available.</p>
+
+<div class="hero-buttons">
+<a href="tel:+918499994140" class="btn call-btn">📞 Call Now</a>
+<a href="https://wa.me/918499994140" class="btn wa-btn" target="_blank">💬 WhatsApp</a>
+</div>
+</div>
+
+<div class="hero-right">
+<img src="images/rk.png" alt="RK Sir">
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+<section class="stats">
+<div class="container">
+<div class="stats-grid">
+
+<div class="stat-box">
+<h3>15+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-box">
+<h3>40+</h3>
+<p>Students Placed</p>
+</div>
+
+<div class="stat-box">
+<h3>Hostel</h3>
+<p>Safe Facility</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- COURSES -->
+<section class="section">
+<div class="container">
+<h2>Our Coaching Programs</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Navodaya Coaching</h3>
+<p>Special guidance for Navodaya 6th Class Entrance.</p>
+</div>
+
+<div class="card">
+<h3>Sainik Coaching</h3>
+<p>Complete training for Sainik School entrance exams.</p>
+</div>
+
+<div class="card">
+<h3>Online Classes</h3>
+<p>Attend classes from home with expert guidance.</p>
+</div>
+
+<div class="card">
+<h3>Offline Classes</h3>
+<p>Daily classroom coaching with practice tests.</p>
+</div>
+
+<div class="card">
+<h3>Hostel Facility</h3>
+<p>Safe and disciplined hostel for students.</p>
+</div>
+
+<div class="card">
+<h3>Personal Attention</h3>
+<p>Focused care for every student.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- RANKERS -->
+<section class="section">
+<div class="container">
+<h2>Our Rankers</h2>
+
+<div class="rankers">
+<img src="images/r1.png">
+<img src="images/r2.png">
+<img src="images/r3.png">
+<img src="images/r4.png">
+<img src="images/r5.png">
+<img src="images/r6.png">
+<img src="images/r7.png">
+<img src="images/r8.png">
+</div>
+
+</div>
+</section>
+
+
+<!-- CAMPUS -->
+<section class="section">
+<div class="container">
+<h2>Class Rooms & Environment</h2>
+
+<div class="gallery">
+<img src="images/env1.png">
+<img src="images/env2.png">
+<img src="images/env3.png">
+</div>
+
+</div>
+</section>
+
+
+<footer>
+RK Navodaya Coaching Center <br>
+📞 8499994140 / 9989178751
+</footer>
+
+
+<!-- FLOATING CONTACT -->
+<div class="float-wrap">
+
+<a href="tel:+918499994140" class="float-btn float-call">📞</a>
+
+<a href="https://wa.me/918499994140" target="_blank" class="float-btn float-wa">💬</a>
+
+</div>
+
+</body>
+</html>
